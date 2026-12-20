@@ -1,0 +1,5 @@
+- hp
+- damage
+- critical_chance (might be 0%)
+- speed : if incoming attack is slower than it's speed, then it can (not guaranteed) dodge
+- energy (serves as manna as well and melee skills)
